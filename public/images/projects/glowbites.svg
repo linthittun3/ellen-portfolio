@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="GlowBites project cover">
+  <rect width="1200" height="900" fill="#E9E2D2"/>
+  <rect x="38" y="38" width="1124" height="824" fill="none" stroke="#C7B79D" stroke-width="1.5"/>
+  <circle cx="862" cy="396" r="282" fill="#F6F1E7"/>
+  <circle cx="862" cy="396" r="282" fill="none" stroke="#C7B79D" stroke-width="2"/>
+  <circle cx="862" cy="396" r="206" fill="#E2D6C0"/>
+  <circle cx="862" cy="396" r="128" fill="#F6F1E7"/>
+  <g transform="translate(862 396)"><ellipse cx="0" cy="-118" rx="42" ry="86" fill="#8A936F" transform="rotate(-25)" opacity="0.95"/><ellipse cx="0" cy="-118" rx="42" ry="86" fill="#A9B29A" transform="rotate(-95)" opacity="0.95"/><ellipse cx="0" cy="-118" rx="42" ry="86" fill="#C4846A" transform="rotate(200)" opacity="0.95"/><ellipse cx="0" cy="-118" rx="42" ry="86" fill="#7C8465" transform="rotate(130)" opacity="0.95"/><ellipse cx="0" cy="-118" rx="42" ry="86" fill="#B7BFA6" transform="rotate(35)" opacity="0.95"/></g>
+  <circle cx="862" cy="396" r="26" fill="#D9C6A6"/>
+  <text x="96" y="122" font-family="'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="500" letter-spacing="5.5" fill="#8A6A4A">ACADEMIC CASE STUDY · 2026</text>
+  <line x1="96" y1="146" x2="300" y2="146" stroke="#B9A98F" stroke-width="1.5"/>
+  <text x="82" y="712" font-family="'Cormorant Garamond','Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="182" font-weight="500" fill="#2A2622">Glow<tspan font-style="italic" fill="#77805F">Bites</tspan></text>
+  <line x1="96" y1="758" x2="620" y2="758" stroke="#B9A98F" stroke-width="1.5"/>
+  <text x="96" y="804" font-family="'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" fill="#575046">Data-driven marketing for a healthy meal subscription</text>
+  <text x="96" y="842" font-family="'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" letter-spacing="4" fill="#8A8175">MARKETING STRATEGY · MARKET RESEARCH</text>
+</svg>

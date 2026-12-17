@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="TS monogram placeholder">
+  <rect width="400" height="400" rx="88" fill="#2B2A29"/>
+  <rect x="18" y="18" width="364" height="364" rx="72" fill="none" stroke="#FFFFFF22" stroke-width="2"/>
+  <text x="200" y="244" text-anchor="middle" font-family="'Cormorant Garamond','Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="150" font-weight="500" font-style="normal" fill="#F0E7D8" letter-spacing="2">TS</text>
+  <circle cx="200" cy="312" r="5" fill="#D7A85C"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="TREVA Premium Haircare brand strategy project cover">
+  <rect width="1200" height="900" fill="#E9D8CF"/>
+  <rect x="38" y="38" width="1124" height="824" fill="none" stroke="#C9AE9F" stroke-width="1.5"/>
+  <circle cx="880" cy="420" r="292" fill="#F3E9E2"/>
+  <circle cx="880" cy="420" r="292" fill="none" stroke="#C9AE9F" stroke-width="1.5"/>
+  <rect x="796" y="420" width="172" height="330" rx="30" fill="#3A2C28"/>
+  <rect x="850" y="346" width="64" height="82" fill="#3A2C28"/>
+  <rect x="836" y="262" width="92" height="92" rx="16" fill="#B88E72"/>
+  <rect x="830" y="500" width="104" height="150" rx="8" fill="#F3E9E2"/>
+  <text x="882" y="566" text-anchor="middle" font-family="'Cormorant Garamond','Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="34" font-weight="600" letter-spacing="2" fill="#3A2C28">TREVA</text>
+  <line x1="852" y1="586" x2="912" y2="586" stroke="#B88E72" stroke-width="1.5"/>
+  <text x="882" y="614" text-anchor="middle" font-family="'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" letter-spacing="2.6" fill="#6E574E">PREMIUM HAIRCARE</text>
+  <text x="96" y="122" font-family="'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="500" letter-spacing="5.5" fill="#8C5B4C">BRAND STRATEGY · 2025</text>
+  <line x1="96" y1="146" x2="300" y2="146" stroke="#BFA08F" stroke-width="1.5"/>
+  <text x="90" y="646" font-family="'Cormorant Garamond','Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="150" font-weight="500" letter-spacing="10" fill="#3A2C28">TREVA</text>
+  <text x="96" y="726" font-family="'Cormorant Garamond','Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="62" font-style="italic" fill="#8C5B4C">Premium Haircare</text>
+  <line x1="96" y1="770" x2="620" y2="770" stroke="#BFA08F" stroke-width="1.5"/>
+  <text x="96" y="814" font-family="'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" fill="#5F5049">Branding &amp; marketing strategy for a premium haircare brand</text>
+  <text x="96" y="850" font-family="'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="500" letter-spacing="4" fill="#8A756B">BRAND MANAGEMENT · POSITIONING · SEGMENTATION</text>
+</svg>

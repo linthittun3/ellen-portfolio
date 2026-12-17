@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="IELTS Academic certificate preview placeholder">
+  <rect width="1400" height="1000" fill="#F1ECE3"/>
+  <rect x="44" y="44" width="1312" height="912" fill="none" stroke="#CEBFA9" stroke-width="2"/>
+  <rect x="62" y="62" width="1276" height="876" fill="none" stroke="#DED2C1" stroke-width="1"/>
+  <circle cx="700" cy="330" r="112" fill="#E8DDCB"/>
+  <circle cx="700" cy="330" r="112" fill="none" stroke="#C7B393" stroke-width="2"/>
+  <text x="700" y="372" text-anchor="middle" font-family="'Cormorant Garamond','Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="116" font-style="italic" fill="#6E583E">BC</text>
+  <g transform="translate(700 736)" fill="none" stroke="#9A8B77" stroke-width="2.5" stroke-linecap="round">
+    <rect x="-46" y="-58" width="92" height="116" rx="8" fill="#F8F4EC"/>
+    <path d="M-22 -24 H22 M-22 0 H22 M-22 24 H8"/>
+  </g>
+  <text x="700" y="500" text-anchor="middle" font-family="'Cormorant Garamond','Playfair Display','Didot','Bodoni 72',Georgia,'Times New Roman',serif" font-size="66" font-weight="500" fill="#2A2622">IELTS Academic</text>
+  <text x="700" y="552" text-anchor="middle" font-family="'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="500" letter-spacing="5.5" fill="#8A6A4A">BRITISH COUNCIL</text>
+  <line x1="600" y1="592" x2="800" y2="592" stroke="#C7B393" stroke-width="1.5"/>
+  <text x="700" y="858" text-anchor="middle" font-family="'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" letter-spacing="4.5" fill="#8A8175">CERTIFICATE PREVIEW COMING SOON</text>
+</svg>

@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+
+    /* Warm beige / cream — light theme */
+    --background: 247 244 238; /* #F7F4EE */
+    --surface: 239 234 225; /* #EFEAE1 */
+    --card: 255 254 250; /* #FFFEFA */
+    --foreground: 41 39 34; /* #292722 */
+    --muted: 110 104 95; /* #6E685F — AA on both background & surface */
+    --accent: 165 139 112; /* #A58B70 */
+    --accent-strong: 122 97 72; /* #7A6148 — AA for accent text */
+    --accent-soft: 238 229 217; /* #EEE5D9 */
+    --border: 229 222 211; /* #E5DED3 */
+  }
+
+  .dark {
+    color-scheme: dark;
+
+    /* Warm charcoal — dark theme */
+    --background: 25 24 23; /* #191817 */
+    --surface: 36 34 32; /* #242220 */
+    --card: 44 41 38; /* #2C2926 */
+    --foreground: 242 237 229; /* #F2EDE5 */
+    --muted: 181 170 156; /* #B5AA9C */
+    --accent: 197 169 137; /* #C5A989 */
+    --accent-strong: 217 190 159; /* #D9BE9F */
+    --accent-soft: 60 51 43; /* #3C332B */
+    --border: 65 59 53; /* #413B35 */
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    overflow-x: clip;
+    font-feature-settings: 'kern', 'liga';
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgb(var(--accent) / 0.32);
+    color: rgb(var(--foreground));
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent-strong));
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      scroll-padding-top: 4.5rem;
+    }
+
+    ::-webkit-scrollbar {
+      width: 10px;
+      height: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgb(var(--background));
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgb(var(--border));
+      border: 3px solid rgb(var(--background));
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgb(var(--accent));
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8 lg:px-10;
+  }
+
+  .section-y {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.26em] text-accent-strong;
+  }
+
+  .eyebrow-line::before {
+    content: '';
+    @apply block h-px w-7 bg-accent;
+  }
+
+  .tag {
+    @apply inline-flex items-center rounded-full border border-border bg-card px-3 py-1 text-[12.5px] font-medium leading-5 text-foreground/85;
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-strong focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+  }
+
+  .skip-link {
+    @apply fixed left-4 top-4 z-[100] -translate-y-24 rounded-full bg-foreground px-5 py-3 text-sm font-medium text-background shadow-lift transition-transform duration-200 focus:translate-y-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-strong focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .bg-dot-grid {
+    background-image: radial-gradient(
+      rgb(var(--border) / 0.85) 1px,
+      transparent 1px
+    );
+    background-size: 22px 22px;
+  }
+
+  /*
+   * Applied briefly by ThemeToggle while switching themes so every surface
+   * glides between the beige and charcoal palettes.
+   */
+  html.theme-transition,
+  html.theme-transition *,
+  html.theme-transition *::before,
+  html.theme-transition *::after {
+    transition-property: background-color, border-color, color, fill, stroke,
+      box-shadow !important;
+    transition-duration: 420ms !important;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+    transition-delay: 0ms !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
