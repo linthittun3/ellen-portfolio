@@ -1,7 +1,15 @@
 /**
- * Site-wide constants. Set NEXT_PUBLIC_SITE_URL in your Vercel project
- * (e.g. https://your-domain.vercel.app) so canonical + Open Graph URLs resolve.
+ * Set NEXT_PUBLIC_SITE_URL in the deployment environment so canonical and
+ * Open Graph URLs resolve to the public site.
  */
+export const BASE_PATH = (process.env.NEXT_PUBLIC_BASE_PATH ?? '').replace(
+  /\/$/,
+  '',
+);
+
+export const withBasePath = (path: string) =>
+  `${BASE_PATH}${path.startsWith('/') ? path : `/${path}`}`;
+
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL ?? 'https://ellen-eaindray.vercel.app'
 ).replace(/\/$/, '');

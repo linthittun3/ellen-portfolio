@@ -107,6 +107,14 @@ public/
 - **Project modal**: opens project details on card / "Details" click using the same accessible `Modal` primitive.
 - **SEO**: per-page metadata, canonical, Open Graph + Twitter cards, JSON-LD `Person` schema, `sitemap.xml`, `robots.txt`, semantic landmarks and descriptive alt text.
 
+## Deploying to GitHub Pages
+
+This repository is configured for a static export and includes a GitHub Actions workflow at `.github/workflows/deploy-pages.yml`. Pushes to `main` build and deploy the site automatically at:
+
+`https://linthittun3.github.io/ellen-portfolio/`
+
+In the repository settings, open **Pages** and set **Source** to **GitHub Actions**. The workflow supplies the project base path and production URL so assets, metadata and the downloadable CV resolve correctly.
+
 ## Deploying to Vercel
 
 Import the repository into Vercel (framework preset: Next.js; build command `npm run build`). Set the optional environment variable `NEXT_PUBLIC_SITE_URL` to the final custom domain so canonical URLs, Open Graph, sitemap and JSON-LD point to it.

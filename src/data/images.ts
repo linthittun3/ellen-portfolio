@@ -1,4 +1,5 @@
 import type { ImageAsset } from '@/types/content';
+import { withBasePath } from '@/lib/site';
 
 /**
  * Centralised image map — the single place to update asset paths.
@@ -14,7 +15,7 @@ import type { ImageAsset } from '@/types/content';
  */
 
 const asset = (src: string, alt: string, placeholder = false): ImageAsset => ({
-  src,
+  src: withBasePath(src),
   alt,
   placeholder,
 });

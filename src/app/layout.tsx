@@ -9,6 +9,7 @@ import {
   SITE_NAME,
   SITE_TITLE,
   SITE_URL,
+  withBasePath,
 } from '@/lib/site';
 import './globals.css';
 
@@ -70,18 +71,18 @@ export const metadata: Metadata = {
     'Thailand',
   ],
   alternates: {
-    canonical: '/',
+    canonical: SITE_URL,
   },
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: '/',
+    url: SITE_URL,
     siteName: SITE_NAME,
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     images: [
       {
-        url: '/og-image.png',
+        url: withBasePath('/og-image.png'),
         width: 1200,
         height: 630,
         alt: 'Htet Myat Lwin (Ellen) Eaindray — Portfolio',
@@ -92,7 +93,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    images: ['/og-image.png'],
+    images: [withBasePath('/og-image.png')],
   },
   robots: {
     index: true,

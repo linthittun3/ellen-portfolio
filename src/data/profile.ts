@@ -1,4 +1,5 @@
 import type { NavItem, SectionId, SocialLink, Stat } from '@/types/content';
+import { withBasePath } from '@/lib/site';
 
 export const PROFILE = {
   /** Full name exactly as supplied. */
@@ -45,7 +46,7 @@ export const PROFILE = {
   // TODO: replace with Ellen's LinkedIn profile URL
   linkedin: 'https://www.linkedin.com/',
   locationLabel: 'Thailand',
-  cvUrl: '/Htet_Myat_Lwin_Eaindray_CV.pdf',
+  cvUrl: withBasePath('/Htet_Myat_Lwin_Eaindray_CV.pdf'),
   cvFileName: 'Htet_Myat_Lwin_Eaindray_CV.pdf',
 } as const;
 
